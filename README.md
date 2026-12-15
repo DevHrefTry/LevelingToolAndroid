@@ -88,7 +88,9 @@ A prebuilt release APK is available in the repository at:
 
 [Open the Android release APK folder](app/release/)
 
-Open the folder and download the `.apk` file to your Android device to install the app.
+Open the folder, download the release `.apk` file to your Android device, and tap the downloaded file to install it. Android may ask you to allow the app you used to download or open the APK to install unknown apps. Only enable this permission for a source you trust.
+
+The app requires **Android 10 (API level 29) or later**.
 
 ## Accuracy and intended use
 
@@ -98,4 +100,41 @@ GPS positioning on a phone is approximate and can be off by several metres. The 
 
 ## Installation and development
 
-Installation steps, build instructions, minimum Android version, and the technology stack are not included here because the project source and build configuration have not yet been provided. Add those project-specific details here when publishing the repository.
+### Android configuration
+
+The Android application module is configured with the following values:
+
+| Setting | Value |
+|---|---|
+| Application ID / namespace | `com.levelingtool.android` |
+| Minimum Android version | Android 10 (API 29) |
+| Compile SDK | 37 |
+| Target SDK | 37 |
+| Android Build Tools | 37.0.0 |
+| Java source / target compatibility | Java 11 |
+| Version name | `1.0` |
+| Version code | `1` |
+
+### Build a release APK
+
+The following command uses the Gradle wrapper from the Android project directory. Run it from the repository root in PowerShell:
+
+```powershell
+cd .\LevelingToolAndroid
+.\gradlew.bat :app:assembleRelease
+```
+
+On macOS or Linux, run:
+
+```bash
+cd LevelingToolAndroid
+./gradlew :app:assembleRelease
+```
+
+When the release build completes, the APK output is placed in:
+
+```text
+LevelingToolAndroid/app/build/outputs/apk/release/
+```
+
+The release build may require a release signing configuration, depending on how the project is configured. Use a properly signed APK for distribution.
