@@ -1,0 +1,11 @@
+type,project,units,plane,surface_locked,id,east_m,north_m,staff_m,height_m,latitude,longitude,accuracy_m,captured_ms,boundary_order,point_locked
+LEVELING_1,"Garden",cm,0,0,,,,,,,,,,,
+ZERO,,,,,0,0,0,1.65,0,,,,0,,0
+POINT,,,,,1,2,2,1.7,-0.05,,,,0,1,0
+POINT,,,,,2,3,12,1.6,0.05,,,,0,2,0
+POINT,,,,,3,11,14,1.45,0.2,,,,0,3,0
+POINT,,,,,4,17,10,1.54,0.11,,,,0,4,0
+POINT,,,,,5,14,3,1.79,-0.14,,,,0,5,0
+POINT,,,,,6,9,1,1.73,-0.08,,,,0,6,0
+POINT,,,,,7,9,8,1.57,0.08,,,,0,,0
+POINT,,,,,8,6,5,1.68,-0.03,,,,0,,0

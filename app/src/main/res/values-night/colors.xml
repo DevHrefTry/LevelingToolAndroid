@@ -1,0 +1,16 @@
+<resources>
+    <color name="background">#0D1816</color>
+    <color name="panel">#162622</color>
+    <color name="ink">#F1F7F4</color>
+    <color name="muted">#B2C6BF</color>
+    <color name="border">#2C413B</color>
+    <color name="accent">#83E3BE</color>
+    <color name="on_accent">#082C22</color>
+    <color name="tint">#204238</color>
+    <color name="map">#142B26</color>
+    <color name="grid">#2A473E</color>
+    <color name="orange">#FFAE72</color>
+    <color name="blue">#88C7FF</color>
+    <color name="yellow">#FFCC54</color>
+    <color name="warning">#47361F</color>
+</resources>
