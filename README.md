@@ -86,7 +86,7 @@ The screenshots below show the main project flow and the available measurement, 
 
 A prebuilt release APK is available in the repository at:
 
-[Open the Android release APK folder](app/apk/release/)
+[Open the Android release APK folder](app/release/)
 
 Open the folder and download the `.apk` file to your Android device to install the app.
 
